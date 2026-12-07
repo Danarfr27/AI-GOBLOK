@@ -17,7 +17,7 @@ except ImportError:
     SR_AVAILABLE = False
 
 # Konfigurasi API Sumopod
-SUMOPOD_API_KEY = "sk-mcYXIcZ-dn93GZ87S8pAUA"
+SUMOPOD_API_KEY = "APIKEY LU MASUKIN DISINI YA BANGSAT, BISA PAKE APIKEY APAPUN"
 SUMOPOD_BASE_URL = "https://ai.sumopod.com/v1"
 
 client = OpenAI(
